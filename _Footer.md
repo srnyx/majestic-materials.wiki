@@ -1,6 +1,6 @@
 [Modrinth]: https://modrinth.com/plugin/majestic-materials
 [Hangar]: https://hangar.papermc.io/srnyx/MajesticMaterials
-[Spigot]: https://spigotmc.org/resources/123456
+[Spigot]: https://spigotmc.org/resources/114887
 [Bukkit]: https://dev.bukkit.org/projects/majestic-materials
 [GitHub]: https://github.com/srnyx/majestic-materials/releases
 
